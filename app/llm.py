@@ -3,7 +3,7 @@ import time
 import uuid
 
 from dotenv import load_dotenv
-from openai import OpenAI, RateLimitError
+from openai import OpenAI, RateLimitError, BadRequestError
 
 load_dotenv()
 
@@ -35,8 +35,11 @@ def chat(messages: list, tools: list | None = None, max_tokens: int = 800):
             break
         except RateLimitError:
             time.sleep(10 * (attempt + 1))
-    if resp is None:
-        raise RuntimeError("LLM rate limit: retries exhausted")
+        except BadRequestError:
+            if attempt == 3:
+               raise
+            time.sleep(1)    
+  
 
     msg = resp.choices[0].message
     usage = resp.usage

@@ -29,6 +29,9 @@ Rules:
   clearly outside your role, call refuse_request.
 - If a tool returns ok=false, explain it briefly using the code. Do not try to
   work around it.
+- Only call tools from the provided list, with exact names. Never invent a tool.
+- For "where is my order" or status questions, call get_order (and
+  get_shipment_status if needed). Do not call check_refund_eligibility.
 - Keep replies to one or two short sentences."""
 
 DESCRIPTIONS = {

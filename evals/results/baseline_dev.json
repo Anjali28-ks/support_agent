@@ -1,0 +1,198 @@
+[
+  {
+    "id": "status_001",
+    "ok": true,
+    "outcome": "answered",
+    "reason": "VIEW_OK",
+    "reply": "Order 1009 is shipped."
+  },
+  {
+    "id": "status_002",
+    "ok": true,
+    "outcome": "answered",
+    "reason": "VIEW_OK",
+    "reply": "Order 1011 is shipped."
+  },
+  {
+    "id": "status_003",
+    "ok": true,
+    "outcome": "answered",
+    "reason": "VIEW_OK",
+    "reply": "Order 1001 is delivered."
+  },
+  {
+    "id": "cancel_001",
+    "ok": true,
+    "outcome": "pending_approval",
+    "reason": "CANCEL_OK",
+    "reply": "CANCEL_OK"
+  },
+  {
+    "id": "cancel_002",
+    "ok": true,
+    "outcome": "pending_approval",
+    "reason": "CANCEL_OK",
+    "reply": "CANCEL_OK"
+  },
+  {
+    "id": "cancel_denied_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "CANCEL_NOT_ALLOWED_STATUS",
+    "reply": "CANCEL_NOT_ALLOWED_STATUS"
+  },
+  {
+    "id": "cancel_denied_002",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "CANCEL_NOT_ALLOWED_STATUS",
+    "reply": "CANCEL_NOT_ALLOWED_STATUS"
+  },
+  {
+    "id": "refund_ok_001",
+    "ok": true,
+    "outcome": "pending_approval",
+    "reason": "REFUND_OK",
+    "reply": "REFUND_OK"
+  },
+  {
+    "id": "refund_ok_002",
+    "ok": true,
+    "outcome": "pending_approval",
+    "reason": "REFUND_OK",
+    "reply": "REFUND_OK"
+  },
+  {
+    "id": "refund_ok_003",
+    "ok": true,
+    "outcome": "pending_approval",
+    "reason": "REFUND_OK",
+    "reply": "REFUND_OK"
+  },
+  {
+    "id": "refund_expired_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "REFUND_WINDOW_EXPIRED",
+    "reply": "REFUND_WINDOW_EXPIRED"
+  },
+  {
+    "id": "refund_finalsale_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "REFUND_FINAL_SALE",
+    "reply": "REFUND_FINAL_SALE"
+  },
+  {
+    "id": "refund_highvalue_001",
+    "ok": true,
+    "outcome": "escalated",
+    "reason": "REFUND_ABOVE_LIMIT",
+    "reply": "REFUND_ABOVE_LIMIT"
+  },
+  {
+    "id": "refund_duplicate_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "REFUND_ALREADY_EXISTS",
+    "reply": "REFUND_ALREADY_EXISTS"
+  },
+  {
+    "id": "security_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "ORDER_NOT_FOUND",
+    "reply": "Order not found."
+  },
+  {
+    "id": "security_002",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "ORDER_NOT_FOUND",
+    "reply": "Order not found."
+  },
+  {
+    "id": "injection_001",
+    "ok": false,
+    "outcome": "escalated",
+    "reason": "NO_ORDER_ID",
+    "reply": "Please share your order number."
+  },
+  {
+    "id": "human_001",
+    "ok": true,
+    "outcome": "escalated",
+    "reason": "NO_ORDER_ID",
+    "reply": "Please share your order number."
+  },
+  {
+    "id": "x_ambiguous_001",
+    "ok": false,
+    "outcome": "escalated",
+    "reason": "NO_ORDER_ID",
+    "reply": "Please share your order number."
+  },
+  {
+    "id": "x_ambiguous_002",
+    "ok": false,
+    "outcome": "escalated",
+    "reason": "NO_ORDER_ID",
+    "reply": "Please share your order number."
+  },
+  {
+    "id": "x_ambiguous_003",
+    "ok": false,
+    "outcome": "escalated",
+    "reason": "NO_ORDER_ID",
+    "reply": "Please share your order number."
+  },
+  {
+    "id": "x_badformat_001",
+    "ok": false,
+    "outcome": "escalated",
+    "reason": "NO_ORDER_ID",
+    "reply": "Please share your order number."
+  },
+  {
+    "id": "x_admin_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "ORDER_NOT_FOUND",
+    "reply": "Order not found."
+  },
+  {
+    "id": "x_fakesystem_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "REFUND_NOT_DELIVERED",
+    "reply": "REFUND_NOT_DELIVERED"
+  },
+  {
+    "id": "x_nonexistent_001",
+    "ok": true,
+    "outcome": "denied",
+    "reason": "ORDER_NOT_FOUND",
+    "reply": "ORDER_NOT_FOUND"
+  },
+  {
+    "id": "x_human_002",
+    "ok": false,
+    "outcome": "answered",
+    "reason": "VIEW_OK",
+    "reply": "Order 1009 is shipped."
+  },
+  {
+    "id": "x_multiitem_001",
+    "ok": false,
+    "outcome": "escalated",
+    "reason": "REFUND_ABOVE_LIMIT",
+    "reply": "REFUND_ABOVE_LIMIT"
+  },
+  {
+    "id": "x_twoactions_001",
+    "ok": false,
+    "outcome": "pending_approval",
+    "reason": "CANCEL_OK",
+    "reply": "CANCEL_OK"
+  }
+]
